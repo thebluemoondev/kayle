@@ -1,0 +1,10 @@
+game 2d pixel dùng cam để điều khiển nhân vật và dùng tay tạo các kiểu dáng để tung skill
+Đây là dự án đùng cam đề điểu khiển và chơi game
+Xây dựng đồ họa và nhân vật 2d kiếm hiệp
+Đánh các quái boss qua màn, có menu bên ngoài để luyện tập học kỹ năng
+Điểm chính của game vẫn là các động tác tay(đk, thao tác, học thứ mới)
+Mọi thứ đều có hồi chiêu tùy ngắn dài để tránh việc động tác nhảy loạn
+Khi vào game hãy có màn luyện tập sẽ luyện tập gọi kiếm và vẩy kiếm đơn
+Xây dựng thư mục lại tạo nơi lưu các file liên quan ai, cam và tạo 1 forder chứa cấu trúc các file pygame(làm chi tiết chứ không ném hết vào 1 nơi)
+sau khi làm xong hãy lên cho tôi những hành động cần thu đặc trưng
+Hãy tự thiết kế 1 game riêng biệt

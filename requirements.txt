@@ -1,0 +1,4 @@
+mediapipe>=0.10.20
+numpy>=1.26.0
+opencv-python>=4.9.0
+pygame>=2.5.0

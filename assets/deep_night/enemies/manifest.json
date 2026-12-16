@@ -1,0 +1,146 @@
+{
+  "bandit": {
+    "source_id": "goblin_scout",
+    "name_vi": "Goblin Trinh Sát",
+    "frames": 8,
+    "size": [
+      32,
+      56
+    ]
+  },
+  "orc_raider": {
+    "source_id": "orc_berserker",
+    "name_vi": "Orc Cuồng Chiến",
+    "frames": 8,
+    "size": [
+      68,
+      62
+    ]
+  },
+  "wolf": {
+    "source_id": "night_werewolf",
+    "name_vi": "Ma Sói Đêm Đen",
+    "frames": 8,
+    "size": [
+      53,
+      60
+    ]
+  },
+  "skeleton_warrior": {
+    "source_id": "skeleton_swordsman",
+    "name_vi": "Lính Xương Kiếm Khiên",
+    "frames": 8,
+    "size": [
+      51,
+      58
+    ]
+  },
+  "cultist": {
+    "source_id": "skeleton_lich",
+    "name_vi": "Pháp Sư Xương (Lich)",
+    "frames": 8,
+    "size": [
+      42,
+      58
+    ]
+  },
+  "ice_spirit": {
+    "source_id": "imp_blue",
+    "name_vi": "Tiểu Quỷ Băng (Đinh Ba)",
+    "frames": 4,
+    "size": [
+      64,
+      58
+    ]
+  },
+  "frost_spider": {
+    "source_id": "spider_frost",
+    "name_vi": "Nhện Băng Tuyết",
+    "frames": 6,
+    "size": [
+      61,
+      56
+    ]
+  },
+  "blood_golem": {
+    "source_id": "hellgate_demon",
+    "name_vi": "Ác Quỷ Gác Ngục",
+    "frames": 8,
+    "size": [
+      77,
+      64
+    ]
+  },
+  "crimson_imp": {
+    "source_id": "imp_crimson",
+    "name_vi": "Tiểu Quỷ Đỏ (Đinh Ba)",
+    "frames": 4,
+    "size": [
+      64,
+      58
+    ]
+  },
+  "boss_blade": {
+    "source_id": "labyrinth_minotaur",
+    "name_vi": "Nhân Ngưu Mê Cung",
+    "frames": 8,
+    "size": [
+      101,
+      94
+    ]
+  },
+  "boss_monk": {
+    "source_id": "boss_shadow_pyromancer",
+    "name_vi": "Hắc Pháp Sư Ngọn Lửa",
+    "frames": 4,
+    "size": [
+      78,
+      96
+    ]
+  },
+  "boss_ice": {
+    "source_id": "boss_frost_golem",
+    "name_vi": "Bạch Ngọc Băng Golem (76px)",
+    "frames": 7,
+    "size": [
+      75,
+      96
+    ]
+  },
+  "boss_blood": {
+    "source_id": "boss_demon_overlord",
+    "name_vi": "Quỷ Vương Đầu Lâu Có Cánh (224px)",
+    "frames": 6,
+    "size": [
+      140,
+      118
+    ]
+  },
+  "boss_reaper": {
+    "source_id": "skeleton_reaper",
+    "name_vi": "Tử Thần Lưỡi Hái",
+    "frames": 8,
+    "size": [
+      88,
+      94
+    ]
+  },
+  "boss_hell": {
+    "source_id": "boss_hell_beast",
+    "name_vi": "Hỏa Ngục Cự Ma (160px)",
+    "frames": 4,
+    "size": [
+      73,
+      104
+    ]
+  },
+  "boss_angel": {
+    "source_id": "boss_fallen_angel",
+    "name_vi": "Thiên Thần Sa Ngã (122px)",
+    "frames": 5,
+    "size": [
+      78,
+      102
+    ]
+  }
+}

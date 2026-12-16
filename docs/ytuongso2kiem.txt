@@ -1,0 +1,4 @@
+kiếm mặc định sẽ không xuất hiện
+có 1 động tác gọi kiếm(triệu hồi kiếm) kiếm mặc định sẽ ở sau lưng
+hành động vẩy kiêm thì kiềm sẽ tự đánh mục tiêu
+di chuyển thì sẽ dùng tay trái tùy thuộc vào vị trí tay trái trên màn hình để di chuyển

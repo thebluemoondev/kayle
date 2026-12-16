@@ -1,0 +1,20 @@
+=== HƯỚNG DẪN ĐÓNG GÓI KAYLE: THIÊN DỰC NGỰ KIẾM THÀNH 1 FILE .EXE ===
+
+1. Cài đặt PyInstaller (chỉ cần chạy 1 lần trong .venv):
+   .\.venv\Scripts\pip.exe install pyinstaller
+
+2. Đóng gói lại thành 1 file .exe (sử dụng file cấu hình NguKiemGiangHo.spec):
+   - Build sạch hoàn toàn (khi đổi thư viện / asset lớn):
+     .\.venv\Scripts\pyinstaller.exe --clean --noconfirm NguKiemGiangHo.spec
+
+   - Build nhanh (khi chỉ sửa code Python):
+     .\.venv\Scripts\pyinstaller.exe --noconfirm NguKiemGiangHo.spec
+
+3. File thành phẩm:
+   dist\KayleThienDucNguKiem.exe
+
+Lưu ý:
+- Toàn bộ tài nguyên (sprites, âm thanh, 11 file giọng gọi tên Trung Quốc, video HD chiêu ẩn, mô hình MediaPipe hand_landmarker.task và bộ mẫu cử chỉ gesture_templates) đã được gói sẵn bên trong 1 file .exe duy nhất.
+- Lần đầu mở file .exe ở bất kỳ thư mục nào, game sẽ tự tạo thư mục `data\profile.json` và `gesture_templates\` ngay cạnh file .exe để lưu tiến trình và mẫu tay mới của người chơi.
+- Nếu muốn tạo lại icon .ico từ ảnh biểu tượng:
+  .\.venv\Scripts\python.exe -c "from PIL import Image; Image.open('assets/aetheron_emblem.png').convert('RGBA').save('assets/game_icon.ico', sizes=[(256,256),(128,128),(64,64),(48,48),(32,32),(16,16)])"

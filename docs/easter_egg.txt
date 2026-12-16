@@ -1,0 +1,111 @@
+========================================================
+KAYLE: THIÊN DỰC NGỰ KIẾM - BÍ KÍP TUYỆT KỸ & 10 ĐẠI KIẾM TRẬN
+(MỌI CHIÊU THỨC ĐỀU CÓ ÍT NHẤT 4 ĐỘNG TÁC)
+========================================================
+
+QUY ƯỚC PHÍM & KỸ NĂNG CƠ BẢN (tối đa 5.5s giữa mỗi bước):
+  [G] / [1]     = goi_kiem      (Triệu Hồi Phi Kiếm / Tụ Ấn)
+  [Space] / [3] = vay_kiem_don  (Vẩy Kiếm Đơn)
+  [E] / [2]     = kiem_tran     (Vạn Kiếm Quy Tông / Kiếm Trận)
+  [Q] / [4]     = ho_the        (Kiếm Thuẫn Hộ Thể)
+
+Lưu ý: Sau khi đã Gọi Kiếm [G] lần đầu, bạn có thể bấm liên hoàn các bước tiếp theo
+để tụ ấn kích hoạt chiêu thức ngay cả khi chiêu cơ bản đang hồi chiêu.
+
+========================================================
+[1] TUYỆT KỸ ẨN ĐẶC BIỆT (6 ĐỘNG TÁC - CÓ VIDEO FULL HD)
+--------------------------------------------------------
+Tên Tuyệt Kỹ  : NHẤT KIẾM ĐOẠT THIÊN ĐỊA (一剑夺天地)
+Phím tắt nhanh: [V] (dùng trong Võ Quán, hoặc khi đã Gọi Kiếm và đủ 5 thanh kiếm)
+Điều kiện     : Đủ 5 thanh kiếm trong chiến đấu (mặc định 4 thanh, nhận +1 Kiếm khi diệt 100 quái hoặc bấm nút +1 Kiếm trong [H])
+
+Chuỗi 6 động tác:
+  Bước 1: goi_kiem  [G]
+  Bước 2: goi_kiem  [G]
+  Bước 3: goi_kiem  [G]
+  Bước 4: goi_kiem  [G]
+  Bước 5: goi_kiem  [G]
+  Bước 6: kiem_tran [E]
+Tóm tắt phím  : G -> G -> G -> G -> G -> E
+
+Hiệu ứng:
+  - Mở màn đen chữ Hán "一剑夺天地" đa sắc + lồng tiếng Trung Quốc.
+  - Chiếu video hoạt ảnh full màn hình HD 1280x720 sắc nét.
+  - Đại Kiếm tím khổng lồ lao từ trời cắm thẳng xuống sàn, phóng sét 3 sắc xanh dương – vàng – tím toàn sân (4.8x sát thương + 6 đợt sét).
+
+========================================================
+[2] 10 ĐẠI KIẾM TRẬN HIỆU ỨNG TRÊN SÀN (KHÔNG HOẠT ẢNH - TỒN TẠI 20–26s | HỒI CHIÊU 150s/TRẬN)
+--------------------------------------------------------
+(Kích hoạt tức thì trên mặt sàn: đồ họa 2 tầng xoay ngược chiều R=430–520px,
+6–9 phi kiếm/linh châu quay quanh, vật thể/trụ/gai mọc liên tục từ mặt đất,
+bắn đạn linh khí truy kích/xuyên giáp suốt 20–26s — mỗi đại trận có hồi chiêu riêng 150 giây)
+
+1. BÁT QUÁI LƯỠNG NGHI ĐẠI TRẬN (八卦两仪阵) — 4 động tác | 22s | R=430
+   Chuỗi phím : E -> Q -> E -> Q
+   Skill ID   : kiem_tran -> ho_the -> kiem_tran -> ho_the
+   Mọc từ đất : Trụ đá Bát Quái Âm Dương kèm vòng linh khí trồi lên quanh trận & dưới chân quái.
+   Đạn linh khí: Bắn cặp Lưỡng Nghi Linh Châu uốn lượn truy kích, triệt tiêu đạn quái trên đường bay.
+   Hiệu ứng   : Xóa đạn địch liên tục, hồi 25% HP khai trận + tự hồi máu & duy trì hộ thể trong trận, phóng lôi âm dương (4.2x).
+
+2. CHU TƯỚC PHẦN THIÊN ĐẠI TRẬN (朱雀焚天阵) — 4 động tác | 20.5s | R=450
+   Chuỗi phím : Space -> Space -> E -> Space
+   Skill ID   : vay_kiem_don -> vay_kiem_don -> kiem_tran -> vay_kiem_don
+   Mọc từ đất : Cột nham thạch & lông phượng hỏa diễm bùng lên từ các vết nứt lửa trên sàn.
+   Đạn linh khí: Phóng loạt Hỏa Vũ Chu Tước kéo đuôi lửa, phát nổ vòng lửa khi chạm quái.
+   Hiệu ứng   : 5 cột lửa khổng lồ khai trận + hỏa trụ thiêu đốt liên tục suốt 20.5s (5.0x).
+
+3. HUYỀN BĂNG CỬU U ĐẠI TRẬN (玄冰九幽阵) — 4 động tác | 23s | R=460
+   Chuỗi phím : Q -> Q -> E -> Space
+   Skill ID   : ho_the -> ho_the -> kiem_tran -> vay_kiem_don
+   Mọc từ đất : Cụm 3 gai băng tinh pha lê sắc nhọn nhô vọt lên từ mặt sàn đóng băng.
+   Đạn linh khí: Bắn loạt Băng Tiễn pha lê xuyên mục tiêu, làm chậm sâu quái trúng đạn.
+   Hiệu ứng   : 6 cột băng + làm chậm sâu 55% tốc độ quái & phóng sét băng lam (4.6x).
+
+4. THẤT TINH BẮC ĐẨU ĐẠI TRẬN (七星北斗阵) — 4 động tác | 22s | R=470
+   Chuỗi phím : E -> Space -> Space -> E
+   Skill ID   : kiem_tran -> vay_kiem_don -> vay_kiem_don -> kiem_tran
+   Mọc từ đất : Kiếm bia tinh quang mọc thẳng từ các đỉnh sao Bắc Đẩu kèm hào quang 4 cánh.
+   Đạn linh khí: Bắn Sao Băng Bắc Đẩu tốc độ cao tự động truy kích mục tiêu.
+   Hiệu ứng   : 7 cột thiên tinh nối tia lôi khai trận + liên hoàn giáng thiên tinh lôi xuyên giáp (5.4x).
+
+5. THANH LONG PHÁ VÂN ĐẠI TRẬN (青龙破云阵) — 4 động tác | 22.5s | R=455
+   Chuỗi phím : G -> G -> E -> Space
+   Skill ID   : goi_kiem -> goi_kiem -> kiem_tran -> vay_kiem_don
+   Mọc từ đất : Lốc kiếm Thanh Long xoắn ốc màu ngọc bích bốc thẳng lên trời.
+   Đạn linh khí: Phóng Kiếm Khí Trăng Lưỡi Liềm rộng bản xuyên tới 4 mục tiêu.
+   Hiệu ứng   : Cuốn lốc gió kiếm hút quái về tâm trận & chém kiếm khí ngọc liên hoàn (4.9x).
+
+6. BẠCH HỔ SÁT PHẠT ĐẠI TRẬN (白虎杀伐阵) — 4 động tác | 20s | R=445
+   Chuỗi phím : Space -> E -> Space -> E
+   Skill ID   : vay_kiem_don -> kiem_tran -> vay_kiem_don -> kiem_tran
+   Mọc từ đất : Cụm 3 lưỡi trảo kiếm Bạch Hổ sắc lạnh đâm chéo vọt lên từ sàn đấu.
+   Đạn linh khí: Bắn loạt Châm Trảm Bạch Hổ siêu tốc xuyên mục tiêu (100% chí mạng).
+   Hiệu ứng   : 100% bạo kích chí mạng toàn vùng trận + liên tục chém trảm bạch kim (5.8x).
+
+7. TRẤN HỒN KIM CƯƠNG ĐẠI TRẬN (镇魂金刚阵) — 4 động tác | 25s | R=440
+   Chuỗi phím : Q -> E -> Q -> E
+   Skill ID   : ho_the -> kiem_tran -> ho_the -> kiem_tran
+   Mọc từ đất : Đài sen Kim Cương nở rộ trên sàn kèm trụ chày kim quang vươn cao.
+   Đạn linh khí: Phóng Phù Ấn Kim Cương xoay tròn xuyên 3 mục tiêu & xóa sạch đạn địch trên đường bay.
+   Hiệu ứng   : Xóa đạn liên tục, đẩy lùi quái, hồi 30% HP + tự hồi máu & bất tử hộ thể trong trận (4.4x).
+
+8. HUYẾT SÁT TU LA ĐẠI TRẬN (血杀修罗阵) — 4 động tác | 21s | R=460
+   Chuỗi phím : Space -> Q -> Space -> E
+   Skill ID   : vay_kiem_don -> ho_the -> vay_kiem_don -> kiem_tran
+   Mọc từ đất : Cụm gai huyết kiếm & tinh thể Tu La đỏ thẫm đâm vọt từ khe nứt máu.
+   Đạn linh khí: Bắn loạt Huyết Nhận Tu La truy kích gắt, hút máu hồi HP ngay khi trúng quái.
+   Hiệu ứng   : Sát thương 6.0x cực mạnh, chém huyết trảm & hút sinh lực liên tục.
+
+9. THÁI HƯ TINH HÀ ĐẠI TRẬN (太虚星河阵) — 5 động tác | 24s | R=495
+   Chuỗi phím : E -> E -> Q -> Space -> E
+   Skill ID   : kiem_tran -> kiem_tran -> ho_the -> vay_kiem_don -> kiem_tran
+   Mọc từ đất : Vết nứt không gian hư không tím lam xé dọc lơ lửng phía trên sàn đấu.
+   Đạn linh khí: Phóng Cầu Tinh Vân uốn theo xoáy ngân hà, phát nổ vòng hư không khi trúng đích.
+   Hiệu ứng   : Kéo mạnh toàn bộ quái vào hố đen trung tâm & liên hoàn nổ tinh vân kèm hư không lôi (6.5x).
+
+10. CỬU CUNG VẠN KIẾM ĐẠI TRẬN (九宫万剑大阵) — 5 động tác | 26s | R=520
+    Chuỗi phím : G -> E -> G -> E -> Space
+    Skill ID   : goi_kiem -> kiem_tran -> goi_kiem -> kiem_tran -> vay_kiem_don
+    Mọc từ đất : Đại Kiếm Cắm Trận Cửu Cung vàng-ngọc trồi thẳng lên với hộ thủ phát sáng.
+    Đạn linh khí: Bắn loạt Phi Kiếm Cửu Cung tự động truy kích & xuyên mục tiêu liên tục.
+    Hiệu ứng   : 36 mưa kiếm khai trận + 9 mưa kiếm và phóng lôi theo từng nhịp suốt 26s (7.2x).

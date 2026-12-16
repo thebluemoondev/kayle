@@ -1,0 +1,54 @@
+# === Python & Virtual Environments ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# === Test, Lint & Type-Check Caches ===
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# === PyInstaller Build Outputs (giữ lại NguKiemGiangHo.spec) ===
+build/
+dist/
+
+# === Runtime Local Save Data ===
+data/
+
+# === Recorded Gesture Videos (chỉ giữ JSON mẫu trong gesture_templates/) ===
+gesture_templates/**/*.mp4
+gesture_templates/**/*.avi
+
+# === Large Raw / External Source Assets ===
+# Bộ asset nguồn bên thứ ba (đã trích xuất sprite thành phẩm sang assets/deep_night/)
+Deep-Night-character-uxui/
+# Video nguồn thô & bản cutscene pixel cũ (game & .spec dùng nhat_kiem_doat_thien_dia_hd.mp4)
+assets/sources/*.mp4
+assets/cutscenes/*_pixel.mp4
+
+# === IDE, Editor & OS Junk ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+slide.txt
+genanhbia.txt
+
